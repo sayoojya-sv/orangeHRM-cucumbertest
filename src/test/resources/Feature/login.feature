@@ -15,5 +15,5 @@ Scenario: Login using correct username and password
  Given The website is loaded
   When i enter the following users
   | username       | password     |
-  | admin          | Admin        |
+  | admin          | Admin        | 
   | user           | user123      |
